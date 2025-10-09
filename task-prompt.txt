@@ -1,0 +1,11 @@
+Integrate Springfox or springdoc-openapi into a Spring Boot project to automatically generate OpenAPI 3 (Swagger) documentation for a REST API. The library should scan the existing @RestController mappings and generate a full API specification, which can be viewed in a UI at an endpoint like /swagger-ui.html.
+
+**Detailed Prompt:**  
+Integrate either Springfox or springdoc-openapi into an existing Spring Boot project to enable automatic generation of OpenAPI 3 (Swagger) documentation for its REST API. The integration should meet the following requirements:
+
+- The chosen library must scan all existing `@RestController` mappings in the project.
+- It should generate a complete and accurate OpenAPI 3 specification for the API endpoints, including request/response models, parameters, and status codes.
+- The generated API documentation must be accessible via a web-based Swagger UI at an endpoint such as `/swagger-ui.html` or `/swagger-ui/index.html`.
+- Ensure that the documentation updates automatically as controllers or endpoints are added or modified.
+- Provide any necessary configuration or dependency changes (e.g., Maven/Gradle entries, application properties) to enable this functionality.
+- Optionally, include instructions for accessing and using the Swagger UI within the project.
